@@ -71,7 +71,7 @@
     "changelog:generate": "bunx --bun @stacksjs/logsmith --output CHANGELOG.md",
     "release": "bun run changelog:generate && bunx --bun @stacksjs/bumpx prompt --recursive",
     "release:patch": "bun x --bun @stacksjs/bumpx patch --recursive --commit --tag --push --yes",
-    "postinstall": "bunx --bun bun-git-hooks",
+    "hooks:install": "bun-git-hooks",
     "typecheck": "bun --bun tsc --noEmit"
   },
   "devDependencies": {
