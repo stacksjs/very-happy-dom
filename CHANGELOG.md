@@ -1,3 +1,13 @@
+[Compare changes](https://github.com/stacksjs/very-happy-dom/compare/v0.4.1...v0.4.2)
+
+## 🐛 Bug Fixes
+
+- make contributor Git hooks opt-in ([569dfc3](https://github.com/stacksjs/very-happy-dom/commit/569dfc3)) _(by Chris Breuer)_ ([stacksjs/stacks#3383](https://github.com/stacksjs/stacks/issues/3383))
+
+## Contributors
+
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/very-happy-dom/compare/v0.4.0...v0.4.1)
 
 ## 🐛 Bug Fixes
